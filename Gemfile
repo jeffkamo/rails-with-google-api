@@ -20,6 +20,10 @@ gem "jbuilder"
 # Google APIs for Admin Directory (Groups) integration
 gem "google-apis-admin_directory_v1"
 
+# JWT handling for webhook authentication
+gem "jwt"
+gem "net-http"
+
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
 

@@ -419,7 +419,9 @@ DEPENDENCIES
   google-apis-admin_directory_v1
   importmap-rails
   jbuilder
+  jwt
   kamal
+  net-http
   propshaft
   puma (>= 5.0)
   rails (~> 8.0.3)

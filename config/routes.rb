@@ -9,6 +9,9 @@ Rails.application.routes.draw do
   # get "manifest" => "rails/pwa#manifest", as: :pwa_manifest
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
+  # Webhook endpoints
+  post "webhooks/google_groups", to: "webhooks#google_groups"
+
   # Defines the root path route ("/")
   # root "posts#index"
 end
